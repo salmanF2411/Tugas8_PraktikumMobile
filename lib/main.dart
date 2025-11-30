@@ -25,7 +25,7 @@ class MyApp extends StatelessWidget {
     return Consumer<ThemeProvider>(
       builder: (context, tema, child) {
         return MaterialApp(
-          title: 'Demo Tema Aplikasi',
+          title: 'Salman Tugas 8',
           debugShowCheckedModeBanner: false,
           theme: ThemeData.light(useMaterial3: true),
           darkTheme: ThemeData.dark(useMaterial3: true),
